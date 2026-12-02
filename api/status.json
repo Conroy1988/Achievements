@@ -1,11 +1,11 @@
 {
   "api_status": "live",
-  "generated_at": "2026-11-30T06:59:05Z",
+  "generated_at": "2026-12-02T04:19:00Z",
   "health": {
     "label": "Action required",
     "score": 67
   },
-  "latest_successful_audit": "2026-11-30T06:50:45Z",
+  "latest_successful_audit": "2026-12-02T04:18:50Z",
   "metrics": {
     "freshness": {
       "Fresh": 9
