@@ -9,7 +9,7 @@ description: Live operational health, verification freshness, automation status,
 
 **Overall health:** 67/100 — **Action required**
 
-Generated at **2026-12-07 06:58:21 UTC** from repository data and the GitHub API.
+Generated at **2026-12-14 07:06:27 UTC** from repository data and the GitHub API.
 
 ## Current operating state
 
@@ -36,7 +36,7 @@ Generated at **2026-12-07 06:58:21 UTC** from repository data and the GitHub API
 | Verification release | Unknown |
 | Visual regression | Failure |
 
-Latest successful tracked audit: **2026-12-07 06:50:22 UTC**.
+Latest successful tracked audit: **2026-12-14 06:58:56 UTC**.
 
 ## Source resilience
 
